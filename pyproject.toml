@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "citation-span-grounding-verifier"
+version = "0.1.0"
+description = "Verifies that LLM-generated inline [cite:N] claims lexically and numerically match their referenced source spans while catching unsupported extrapolations and swapped indices"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+citation-span-grounding-verifier = "citation_span_grounding_verifier.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["citation_span_grounding_verifier*"]
